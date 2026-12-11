@@ -1,88 +1,14 @@
 {
-	"core:dendroidSoldier" : {
-		"abilities" : {
-			"catapultStop" : {
-				"val" : 0,
-				"type" : "COMBAT_EVENT_TRIGGER",
-				"subtype" : "enchanted",
-				"addInfo" : {
-					"spell" : "siegeBind"
-				},
-				"limiters" : [
-					[
-						"allOf",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "MORE_DAMAGE_FROM_SPELL",
-							"bonusSubtype" : "siegeDendroNot"
-						}
-					],
-
-					[
-						"noneOf",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "MORE_DAMAGE_FROM_SPELL",
-							"bonusSubtype" : "siegeDendro"
-						}
-					]
-				]
-			},
-			"catapultStopActivation" : {
-				"type" : "MORE_DAMAGE_FROM_SPELL",
-				"propagator" : "BATTLE_WIDE",
-				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : [
-					"OPPOSITE_SIDE"
-				],
-				"val" : 100,
-				"subtype" : "siegeBind"
-			}
-		}
-	},
-
-	"core:catapult" : {
-		"abilities" : {
-			"defendingDendroidBlock" : {
-				"type" : "MORE_DAMAGE_FROM_SPELL",
-				"propagator" : "BATTLE_WIDE",
-				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : [
-					"OPPOSITE_SIDE"
-				],
-				"val" : 100,
-				"subtype" : "siegeDendroNot"
-			},
-
-			"attackingDendroidBlock" : {
-				"type" : "MORE_DAMAGE_FROM_SPELL",
-				"propagator" : "HERO",
-				"val" : 100,
-				"subtype" : "siegeDendro"
-			},
-
-			"catapultStop" : {
-				"type" : "NOT_ACTIVE",
-				"limiters" : [
-					[
-						"allOf",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "MORE_DAMAGE_FROM_SPELL",
-							"bonusSubtype" : "siegeBind"
-						}
-					],
-
-					[
-						"noneOf",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "MORE_DAMAGE_FROM_SPELL",
-							"bonusSubtype" : "stopCatapult"
-						}
-					]
-				]
-			}
-		}
-	}
+  "core:dendroidSoldier": {
+    "abilities": {
+      "chpSiegeBind": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "chpSiegeBind",
+        "val": 1,
+        "addInfo": {
+          "spell": "creatures-hidden-potential.siege dendroids:siegeBind"
+        }
+      }
+    }
+  }
 }

@@ -1,77 +1,16 @@
 {
-	"core:minotaurKing" : {
-		"sound" : {
-			"shoot" : "MINKSHOT.wav"
+	"core:minotaurKing": {
+		"sound": {
+			"shoot": "MINKSHOT.wav"
 		},
-
-		"abilities" : {
-			"rageSpeed" : {
-				"type" : "STACKS_SPEED",
-				"val" : 999,
-				"limiters" : [
-					[
-						"anyOf",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "NO_MORALE"
-						}
-					],
-
-					[
-						"noneOf",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "MORE_DAMAGE_FROM_SPELL",
-							"bonusSubtype" : "minosRage"
-						}
-					]
-				]
-			},
-			"enraged" : {
-				"type" : "ENCHANTER",
-				"subtype" : "minosRage",
-				"val" : 2,
-				"addInfo" : 0,
-				"limiters" : [
-					[
-						"anyOf",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "NO_MORALE"
-						}
-					],
-
-					[
-						"noneOf",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "MORE_DAMAGE_FROM_SPELL",
-							"bonusSubtype" : "minosRage"
-						}
-					]
-				]
-			},
-			"castsCount" : {
-				"type" : "CASTS",
-				"val" : 1,
-				"limiters" : [
-					[
-						"anyOf",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "NO_MORALE"
-						}
-					],
-
-					[
-						"noneOf",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "MORE_DAMAGE_FROM_SPELL",
-							"bonusSubtype" : "minosRage"
-						}
-					]
-				]
+		"abilities": {
+			"chpMinosRage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "chpMinosRage",
+				"val": 1,
+				"addInfo": {
+					"spell": "creatures-hidden-potential.enraged minotaur:minosRage"
+				}
 			}
 		}
 	}

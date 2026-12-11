@@ -1,20 +1,22 @@
 {
-	"name" : "Furious Cyclopes",
-	"description" : "A mod changing the way Cyclopes behave when they get blinded (they're not happy).",
-	"author" : "Andruids",
-	"contact" : "madaosoul@gmail.com",
-	"version" : "1.0",
-	"modType" : "Mechanics",
-
-	"spells" : [
-		"config/cyclopsFury.json",
-		"config/cyclopsBlind.json"
-	],
-	"softDepends" : [
-		"wake-of-gods.stackexperience"
-	],
-	"czech" : {
-		"name" : "Zuřiví Kyklopové",
-		"description" : "Mod měnící chování Kyklopů, když jsou oslepeni (nejsou z toho nadšení)."
-	}
+  "name": "Furious Cyclopes",
+  "description": "Blinded Cyclopes rage and attack the nearest creature in melee. Cyclops Kings also gain a two-hex melee attack and no melee penalty until the end of the battle.",
+  "author": "Andruids",
+  "version": "1.0",
+  "modType": "Mechanics",
+  "spells": [
+    "config/cyclopsFury.json",
+    "config/cyclopsBlind.json"
+  ],
+  "scripts": [
+    "config/furyScripts.json"
+  ],
+  "softDepends": [
+    "wake-of-gods.stackexperience"
+  ],
+  "czech": {
+    "name": "Zuřiví Kyklopové",
+    "description": "Mod měnící chování Kyklopů, když jsou oslepeni (nejsou z toho nadšení)."
+  },
+  "contact": "madaosoul@gmail.com"
 }

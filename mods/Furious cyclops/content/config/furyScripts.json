@@ -1,0 +1,11 @@
+{
+	"chpUnlockFury": {
+		"implements": "spellEffect",
+		"script": "spells/chpUnlockFury",
+		"patches": [],
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		}
+	}
+}

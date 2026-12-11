@@ -1,0 +1,20 @@
+{
+	"chpMinosRage": {
+		"implements": "battleEvent",
+		"script": "battleEvent/chpMinosRage",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"properties": {
+				"spell": {
+					"type": "string"
+				}
+			},
+			"required": [
+				"spell"
+			],
+			"additionalProperties": false
+		},
+		"description": "{Minotaur Rage}\nIf morale is zero at the start of battle, casts Frenzy on itself before its first turn in round one, lasting until its first attack."
+	}
+}
