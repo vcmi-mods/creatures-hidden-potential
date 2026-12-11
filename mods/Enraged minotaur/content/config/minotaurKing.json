@@ -1,15 +1,15 @@
 {
-	"core:minotaurKing": {
-		"sound": {
-			"shoot": "MINKSHOT.wav"
+	"core:minotaurKing" : {
+		"sound" : {
+			"shoot" : "MINKSHOT.wav"
 		},
-		"abilities": {
-			"chpMinosRage": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "chpMinosRage",
-				"val": 1,
-				"addInfo": {
-					"spell": "creatures-hidden-potential.enraged minotaur:minosRage"
+		"abilities" : {
+			"chpMinosRage" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "chpMinosRage",
+				"val" : 1,
+				"addInfo" : {
+					"spell" : "creatures-hidden-potential.enraged minotaur:minosRage"
 				}
 			}
 		}

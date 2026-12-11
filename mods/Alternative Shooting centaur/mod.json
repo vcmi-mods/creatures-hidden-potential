@@ -1,18 +1,18 @@
 {
-  "name": "Alternative shooting Centaurs",
-  "description": "Centaurs and Centaur Captains can shoot, but have no innate ammunition. An Ammo Cart or another source of ammunition allows them to shoot.",
-  "author": "Andruids, projectile graphics from another centaur mod (Hobbit, avatar, Troggly)",
-  "contact": "madaosoul@gmail.com",
-  "version": "1.0",
-  "modType": "Mechanics",
-  "creatures": [
-    "config/centaur.json"
-  ],
-  "softDepends": [
-    "wake-of-gods.stackexperience"
-  ],
-  "czech": {
-    "name": "Alternativní střelečtí Kentauři",
-    "description": "Mod přidávající Kentaurům schopnost střílet, ale bez šípů. Potřebují vozík se střelivem, aby mohli střílet."
-  }
+	"name" : "Alternative shooting Centaurs",
+	"description" : "Centaurs and Centaur Captains can shoot, but have no innate ammunition. An Ammo Cart or another source of ammunition allows them to shoot.",
+	"author" : "Andruids, projectile graphics from another centaur mod (Hobbit, avatar, Troggly)",
+	"contact" : "madaosoul@gmail.com",
+	"version" : "1.0",
+	"modType" : "Mechanics",
+	"creatures" : [
+		"config/centaur.json"
+	],
+	"softDepends" : [
+		"wake-of-gods.stackexperience"
+	],
+	"czech" : {
+		"name" : "Alternativní střelečtí Kentauři",
+		"description" : "Mod přidávající Kentaurům schopnost střílet, ale bez šípů. Potřebují vozík se střelivem, aby mohli střílet."
+	}
 }

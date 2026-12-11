@@ -1,24 +1,24 @@
 {
-  "name": "Enraged Minotaurs",
-  "description": "Minotaur Kings with zero morale at the start of battle cast Frenzy on themselves before their first turn in round one, lasting until their first attack.",
-  "author": "Andruids",
-  "contact": "madaosoul@gmail.com",
-  "version": "1.0",
-  "modType": "Mechanics",
-  "creatures": [
-    "config/minotaurKing.json"
-  ],
-  "spells": [
-    "config/minosRage.json"
-  ],
-  "softDepends": [
-    "wake-of-gods.stackexperience"
-  ],
-  "czech": {
-    "name": "Rozzuření Minotauři",
-    "description": "Mod přidávající Králům minotaurů schopnost sesílat kouzlo Zuřivost na začátku bitvy, ale pouze pokud nemají žádnou morálku."
-  },
-  "scripts": [
-    "config/chpMinosRage.json"
-  ]
+	"name" : "Enraged Minotaurs",
+	"description" : "Minotaur Kings with zero morale at the start of battle cast Frenzy on themselves before their first turn in round one, lasting until their first attack.",
+	"author" : "Andruids",
+	"contact" : "madaosoul@gmail.com",
+	"version" : "1.0",
+	"modType" : "Mechanics",
+	"creatures" : [
+		"config/minotaurKing.json"
+	],
+	"spells" : [
+		"config/minosRage.json"
+	],
+	"softDepends" : [
+		"wake-of-gods.stackexperience"
+	],
+	"czech" : {
+		"name" : "Rozzuření Minotauři",
+		"description" : "Mod přidávající Králům minotaurů schopnost sesílat kouzlo Zuřivost na začátku bitvy, ale pouze pokud nemají žádnou morálku."
+	},
+	"scripts" : [
+		"config/chpMinosRage.json"
+	]
 }

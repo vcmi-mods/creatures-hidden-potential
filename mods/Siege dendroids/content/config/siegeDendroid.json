@@ -1,14 +1,14 @@
 {
-  "core:dendroidSoldier": {
-    "abilities": {
-      "chpSiegeBind": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "chpSiegeBind",
-        "val": 1,
-        "addInfo": {
-          "spell": "creatures-hidden-potential.siege dendroids:siegeBind"
-        }
-      }
-    }
-  }
+	"core:dendroidSoldier" : {
+		"abilities" : {
+			"chpSiegeBind" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "chpSiegeBind",
+				"val" : 1,
+				"addInfo" : {
+					"spell" : "creatures-hidden-potential.siege dendroids:siegeBind"
+				}
+			}
+		}
+	}
 }

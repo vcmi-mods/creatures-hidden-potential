@@ -1,58 +1,58 @@
 {
-	"karmaImpact": {
-		"type": "ability",
-		"targetType": "CREATURE",
-		"name": "Karma Impact",
-		"school": {
-			"air": false,
-			"earth": false,
-			"fire": false,
-			"water": false
+	"karmaImpact" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Karma Impact",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
 		},
-		"level": 1,
-		"power": 3,
-		"defaultGainChance": 0,
-		"gainChance": {},
-		"counters": {},
-		"graphics": {
-			"iconImmune": "spells/karmaCurseImmune.bmp",
-			"iconEffect": "spells/karmaCurseEffect.bmp"
+		"level" : 1,
+		"power" : 3,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"counters" : {},
+		"graphics" : {
+			"iconImmune" : "spells/karmaCurseImmune.bmp",
+			"iconEffect" : "spells/karmaCurseEffect.bmp"
 		},
-		"animation": {},
-		"sounds": {},
-		"levels": {
-			"base": {
-				"description": "Has a chance to deal double damage upon retaliation.",
-				"cost": 0,
-				"power": 3,
-				"range": "0",
-				"targetModifier": {
-					"smart": false
+		"animation" : {},
+		"sounds" : {},
+		"levels" : {
+			"base" : {
+				"description" : "Has a chance to deal double damage upon retaliation.",
+				"cost" : 0,
+				"power" : 3,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : false
 				},
-				"battleEffects": {
-					"timed": {
-						"type": "core:timed",
-						"cumulative": false,
-						"bonus": {
-							"karmaRetaliation": {
-								"val": 50,
-								"type": "DOUBLE_DAMAGE_CHANCE",
-								"duration": "UNTIL_ATTACK",
-								"stacking": "chpKarmaImpact",
-								"hidden": true
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"cumulative" : false,
+						"bonus" : {
+							"karmaRetaliation" : {
+								"val" : 50,
+								"type" : "DOUBLE_DAMAGE_CHANCE",
+								"duration" : "UNTIL_ATTACK",
+								"stacking" : "chpKarmaImpact",
+								"hidden" : true
 							}
 						}
 					}
 				}
 			},
-			"none": {},
-			"basic": {},
-			"advanced": {},
-			"expert": {}
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
 		},
-		"targetCondition": {},
-		"flags": {
-			"indifferent": true
+		"targetCondition" : {},
+		"flags" : {
+			"indifferent" : true
 		}
 	}
 }

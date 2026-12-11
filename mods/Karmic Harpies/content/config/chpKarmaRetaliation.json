@@ -1,13 +1,13 @@
 {
-	"chpKarmaRetaliation": {
-		"implements": "battleEvent",
-		"script": "battleEvent/chpKarmaRetaliation",
-		"patches": [],
-		"priority": 0,
-		"schema": {
-			"properties": {},
-			"additionalProperties": false
+	"chpKarmaRetaliation" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/chpKarmaRetaliation",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
 		},
-		"description": "{Karma Curse}\nUnits retaliating against this stack gain a 50% double damage chance."
+		"description" : "{Karma Curse}\nUnits retaliating against this stack gain a 50% double damage chance."
 	}
 }

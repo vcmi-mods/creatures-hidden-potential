@@ -1,57 +1,57 @@
 {
-	"core:blind": {
-		"levels": {
-			"base": {
-				"battleEffects": {
-					"blind": {
-						"bonus": {
-							"notActive": {
-								"limiters": [
+	"core:blind" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"blind" : {
+						"bonus" : {
+							"notActive" : {
+								"limiters" : [
 									"noneOf",
 									{
-										"type": "CREATURE_TYPE_LIMITER",
-										"creature": "core:cyclop",
-										"includeUpgrades": true
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "core:cyclop",
+										"includeUpgrades" : true
 									}
 								]
 							},
-							"attacksNearestCreature": {
-								"type": "ATTACKS_NEAREST_CREATURE",
-								"duration": [
+							"attacksNearestCreature" : {
+								"type" : "ATTACKS_NEAREST_CREATURE",
+								"duration" : [
 									"UNTIL_BEING_ATTACKED",
 									"N_TURNS",
 									"UNTIL_OWN_ATTACK"
 								],
-								"limiters": [
+								"limiters" : [
 									{
-										"type": "CREATURE_TYPE_LIMITER",
-										"creature": "core:cyclop",
-										"includeUpgrades": true
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "core:cyclop",
+										"includeUpgrades" : true
 									}
 								]
 							},
-							"chpRageCannotShoot": {
-								"type": "FORGETFULL",
-								"val": 100,
-								"duration": [
+							"chpRageCannotShoot" : {
+								"type" : "FORGETFULL",
+								"val" : 100,
+								"duration" : [
 									"UNTIL_BEING_ATTACKED",
 									"N_TURNS",
 									"UNTIL_OWN_ATTACK"
 								],
-								"limiters": [
+								"limiters" : [
 									{
-										"type": "CREATURE_TYPE_LIMITER",
-										"creature": "core:cyclop",
-										"includeUpgrades": true
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "core:cyclop",
+										"includeUpgrades" : true
 									}
 								],
-								"hidden": true
+								"hidden" : true
 							}
 						}
 					},
-					"chpUnlockFury": {
-						"type": "creatures-hidden-potential.furious cyclops:chpUnlockFury",
-						"optional": true
+					"chpUnlockFury" : {
+						"type" : "creatures-hidden-potential.furious cyclops:chpUnlockFury",
+						"optional" : true
 					}
 				}
 			}

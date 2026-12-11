@@ -1,64 +1,64 @@
 {
-  "karmaCurse": {
-    "type": "ability",
-    "targetType": "CREATURE",
-    "name": "Karma Curse",
-    "school": {
-      "air": false,
-      "earth": false,
-      "fire": false,
-      "water": false
-    },
-    "level": 1,
-    "power": 3,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "counters": {},
-    "graphics": {
-      "iconImmune": "spells/karmaCurseImmune.bmp",
-      "iconEffect": "spells/karmaCurseEffect.bmp"
-    },
-    "animation": {
-      "affect": [
-        "C04SPE0"
-      ]
-    },
-    "sounds": {
-      "cast": "BADLUCK"
-    },
-    "levels": {
-      "base": {
-        "description": "Until dispelled or the battle ends, units retaliating against this cursed stack gain +50 percentage points to their chance of dealing double damage.",
-        "cost": 0,
-        "power": 3,
-        "range": "0",
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "timed": {
-            "type": "core:timed",
-            "cumulative": false,
-            "bonus": {
-              "chpKarmaRetaliation": {
-                "type": "BATTLE_EVENT_TRIGGER",
-                "subtype": "chpKarmaRetaliation",
-                "val": 50,
-                "duration": "ONE_BATTLE",
-                "stacking": "chpKarmaRetaliation"
-              }
-            }
-          }
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    },
-    "targetCondition": {},
-    "flags": {
-      "negative": true
-    }
-  }
+	"karmaCurse" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Karma Curse",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
+		},
+		"level" : 1,
+		"power" : 3,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"counters" : {},
+		"graphics" : {
+			"iconImmune" : "spells/karmaCurseImmune.bmp",
+			"iconEffect" : "spells/karmaCurseEffect.bmp"
+		},
+		"animation" : {
+			"affect" : [
+				"C04SPE0"
+			]
+		},
+		"sounds" : {
+			"cast" : "BADLUCK"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Until dispelled or the battle ends, units retaliating against this cursed stack gain +50 percentage points to their chance of dealing double damage.",
+				"cost" : 0,
+				"power" : 3,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"cumulative" : false,
+						"bonus" : {
+							"chpKarmaRetaliation" : {
+								"type" : "BATTLE_EVENT_TRIGGER",
+								"subtype" : "chpKarmaRetaliation",
+								"val" : 50,
+								"duration" : "ONE_BATTLE",
+								"stacking" : "chpKarmaRetaliation"
+							}
+						}
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"targetCondition" : {},
+		"flags" : {
+			"negative" : true
+		}
+	}
 }

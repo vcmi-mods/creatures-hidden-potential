@@ -1,24 +1,24 @@
 {
-  "name": "Siege Dendroids",
-  "description": "Defending Dendroid Soldiers bind the enemy catapult for the first round of a siege.",
-  "author": "Andruids",
-  "contact": "madaosoul@gmail.com",
-  "version": "1.0",
-  "modType": "Mechanics",
-  "creatures": [
-    "config/siegeDendroid.json"
-  ],
-  "spells": [
-    "config/siegeBind.json"
-  ],
-  "softDepends": [
-    "wake-of-gods.stackexperience"
-  ],
-  "czech": {
-    "name": "Obléhací Stromoví vojáci",
-    "description": "Mod přidávající kouzelnou schopnost Stromovým vojákům. Pomocí mocných kořenů lesů bašty zadrží nepřátelský katapult v prvním tahu."
-  },
-  "scripts": [
-    "config/chpSiegeBind.json"
-  ]
+	"name" : "Siege Dendroids",
+	"description" : "Defending Dendroid Soldiers bind the enemy catapult for the first round of a siege.",
+	"author" : "Andruids",
+	"contact" : "madaosoul@gmail.com",
+	"version" : "1.0",
+	"modType" : "Mechanics",
+	"creatures" : [
+		"config/siegeDendroid.json"
+	],
+	"spells" : [
+		"config/siegeBind.json"
+	],
+	"softDepends" : [
+		"wake-of-gods.stackexperience"
+	],
+	"czech" : {
+		"name" : "Obléhací Stromoví vojáci",
+		"description" : "Mod přidávající kouzelnou schopnost Stromovým vojákům. Pomocí mocných kořenů lesů bašty zadrží nepřátelský katapult v prvním tahu."
+	},
+	"scripts" : [
+		"config/chpSiegeBind.json"
+	]
 }
