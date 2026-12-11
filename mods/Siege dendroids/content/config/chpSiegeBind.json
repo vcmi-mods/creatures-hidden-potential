@@ -1,0 +1,20 @@
+{
+  "chpSiegeBind": {
+    "implements": "battleEvent",
+    "script": "battleEvent/chpSiegeBind",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "properties": {
+        "spell": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "spell"
+      ],
+      "additionalProperties": false
+    },
+    "description": "{Siege Bind}\nDefending Dendroid Soldiers bind the enemy catapult for the first round."
+  }
+}

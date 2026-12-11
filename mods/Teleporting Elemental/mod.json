@@ -1,19 +1,19 @@
 {
-	"name" : "Teleporting Elementals",
-	"description" : "A mod that changes Energy Elementals movement to teleport.",
-	"author" : "Andruids",
-	"contact" : "madaosoul@gmail.com",
-	"version" : "1.0",
-	"modType" : "Mechanics",
-
-	"creatures" : [
+	"name": "Teleporting Elementals",
+	"description": "A mod that changes Energy Elementals movement to teleport.",
+	"author": "Andruids",
+	"contact": "madaosoul@gmail.com",
+	"version": "1.0",
+	"modType": "Mechanics",
+	"creatures": [
 		"config/energyElemental.json"
 	],
-	"softDepends" : [
-		"wake-of-gods.stackexperience"
+	"softDepends": [
+		"wake-of-gods.stackexperience",
+		"tears-of-ashan"
 	],
-	"czech" : {
-		"name" : "Teleportující Elementálové",
-		"description" : "Mod, který mění pohyb Energetických Elementálů na teleportaci."
+	"czech": {
+		"name": "Teleportující Elementálové",
+		"description": "Mod, který mění pohyb Energetických Elementálů na teleportaci."
 	}
 }

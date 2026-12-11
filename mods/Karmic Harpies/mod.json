@@ -1,23 +1,25 @@
 {
-	"name" : "Karmic Harpies",
-	"description" : "A mod allowing Harpy Hags to cast a lethal curse on one of their foes - the creatures they attack will have a chance to deal double damage on retaliation.",
-	"author" : "Andruids",
-	"contact" : "madaosoul@gmail.com",
-	"version" : "1.0",
-	"modType" : "Mechanics",
-
-	"creatures" : [
-		"config/karmicHarpies.json"
-	],
-	"spells" : [
-		"config/karmaCurse.json",
-		"config/karmaImpact.json"
-	],
-	"softDepends" : [
-		"wake-of-gods.stackexperience"
-	],
-	"czech" : {
-		"name" : "Karmické Harpyje",
-		"description" : "Mod umožňující Starým harpyjím seslat smrtící kletbu na jednoho ze svých nepřátel – tvorové, které napadnou, budou mít šanci způsobit dvojnásobné poškození při odvetě."
-	}
+  "name": "Karmic Harpies",
+  "description": "Harpy Hags can curse one enemy stack per battle. Retaliating units gain +50 percentage points to their chance of dealing double damage against the cursed stack.",
+  "author": "Andruids",
+  "contact": "madaosoul@gmail.com",
+  "version": "1.0",
+  "modType": "Mechanics",
+  "creatures": [
+    "config/karmicHarpies.json"
+  ],
+  "spells": [
+    "config/karmaCurse.json",
+    "config/karmaImpact.json"
+  ],
+  "softDepends": [
+    "wake-of-gods.stackexperience"
+  ],
+  "czech": {
+    "name": "Karmické Harpyje",
+    "description": "Mod umožňující Starým harpyjím seslat smrtící kletbu na jednoho ze svých nepřátel – tvorové, které napadnou, budou mít šanci způsobit dvojnásobné poškození při odvetě."
+  },
+  "scripts": [
+    "config/chpKarmaRetaliation.json"
+  ]
 }

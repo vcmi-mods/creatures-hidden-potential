@@ -1,0 +1,30 @@
+{
+	"hirki-plus-patch.new ranged:hirkyAmmoCartArtifact": {
+		"bonuses": {
+			"chpAmmoSupply_centaur": {
+				"type": "SHOTS",
+				"valueType": "ADDITIVE_VALUE",
+				"val": 5,
+				"propagator": "HERO",
+				"limiters": [
+					{
+						"type": "CREATURE_TYPE_LIMITER",
+						"creature": "core:centaur"
+					}
+				]
+			},
+			"chpAmmoSupply_centaurCaptain": {
+				"type": "SHOTS",
+				"valueType": "ADDITIVE_VALUE",
+				"val": 5,
+				"propagator": "HERO",
+				"limiters": [
+					{
+						"type": "CREATURE_TYPE_LIMITER",
+						"creature": "core:centaurCaptain"
+					}
+				]
+			}
+		}
+	}
+}
